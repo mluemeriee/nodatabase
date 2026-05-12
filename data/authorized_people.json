@@ -1,0 +1,57 @@
+[
+    {
+        "id": "AUTH-174673A3",
+        "firstname": "Morgan Clide",
+        "lastname": "Calibo",
+        "email": "clidecalibojr@gmail.com",
+        "phonenumber": 9810065270,
+        "role": "student",
+        "status": "pending",
+        "created_at": "2026-05-10 18:36:10",
+        "activated_at": null
+    },
+    {
+        "id": "AUTH-32CB7659",
+        "firstname": "Dazai",
+        "lastname": "Tang",
+        "email": "helios.univv@gmail.com",
+        "phonenumber": 9810065270,
+        "role": "student",
+        "status": "activated",
+        "created_at": "2026-05-10 19:23:19",
+        "activated_at": "2026-05-10 19:24:22"
+    },
+    {
+        "id": "AUTH-8CB8E95C",
+        "firstname": "Janne",
+        "lastname": "Guest",
+        "email": "clideroncesvalles@gmail.com",
+        "phonenumber": 9810065270,
+        "role": "faculty",
+        "status": "activated",
+        "created_at": "2026-05-10 22:33:04",
+        "activated_at": "2026-05-10 22:37:47"
+    },
+    {
+        "id": "AUTH-9A9B3BFC",
+        "firstname": "Ken Lu Ren",
+        "lastname": "Zhaogu",
+        "email": "kentlawrencelagundino@gmail.com",
+        "phonenumber": 9301774959,
+        "role": "faculty",
+        "status": "activated",
+        "created_at": "2026-05-11 21:33:55",
+        "activated_at": "2026-05-11 21:36:15"
+    },
+    {
+        "id": "AUTH-AE451408",
+        "firstname": "Dawn",
+        "lastname": "Vessel",
+        "email": "hakienma@gmail.com",
+        "phonenumber": 9810065270,
+        "role": "student",
+        "status": "activated",
+        "created_at": "2026-05-10 18:42:08",
+        "activated_at": "2026-05-10 18:54:25"
+    }
+]
